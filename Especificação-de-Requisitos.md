@@ -18,10 +18,10 @@
 > O sistema deve permitir que o leitor visualize suas estatísticas de leitura.
 * RF6.0 - Registro de Leitura
 > O sistema deve permitir que o leitor registre o progresso da leitura de um livro, como data de início e término, status de leitura (lido, lendo, para ler).
-* RF7.0 - Comentários e Resenhas
-> O sistema deve permitir que o leitor escreva comentários e resenhas detalhadas para cada livro, atribuindo também uma avaliação com uma nota de 0 à 5.
-* RF8.0 - Registro de Citações
-> O sistema deve permitir que o leitor adicione, visualize e gerencie citações de livros de forma separada dos comentários e resenhas. Cada citação deve ter o texto da citação e o número da página (ou equivalente).
+* RF7.0 - Resenhas
+> O sistema deve permitir que o leitor escreva resenhas detalhadas para cada livro, atribuindo também uma avaliação com uma nota de 0 à 5.
+* RF8.0 - Registro de Citações e Comentários
+> O sistema deve permitir que o leitor adicione, visualize e gerencie citações ou comentários de livros de forma separada das resenhas. Cada citação ou comentário deve ter o texto e o número da página (ou equivalente).
 * RF9.0 - Organização de Conteúdo
 > O sistema deve fornecer um espaço para o leitor organizar e pesquisar suas leituras, comentários, resenhas e citações, permitindo filtrar por título, autor ou status de leitura.
 * RF10.0 - Cadastro de Usuários
