@@ -61,13 +61,13 @@
 
 # 7. Restrições Técnicas 
 * RT1.0 – Linguagem e Framework
-> O desenvolvimento do frontend será feito em JavaScript utilizando o framework React, garantindo uma interface dinâmica, responsiva e de fácil manutenção.
+> O desenvolvimento do frontend será feito em TypeScript utilizando o framework React, garantindo uma interface dinâmica, responsiva e de fácil manutenção.
 * RT2.0 – Backend
-> A aplicação utilizará os serviços do Firebase (Authentication, Firestore, Functions e Hosting) para autenticação, persistência de dados, regras de segurança e lógica de negócios no servidor, garantindo escalabilidade e simplicidade na integração com o frontend.
+> A aplicação utilizará os serviços do Supabase para autenticação, persistência de dados, regras de segurança e lógica de negócios no servidor, garantindo escalabilidade e simplicidade na integração com o frontend.
 * RT3.0 – Banco de Dados
-> O banco de dados utilizado será o Cloud Firestore do Firebase, que oferece armazenamento em nuvem NoSQL, escalabilidade automática e sincronização em tempo real entre usuários e dispositivos.
+> O banco de dados utilizado será o Cloud do Supabase, que oferece armazenamento em nuvem, escalabilidade automática e sincronização em tempo real entre usuários e dispositivos.
 * RT4.0 – Hospedagem e Cloud
-> O sistema será hospedado diretamente no Firebase Hosting, que fornece deploy rápido, HTTPS automático e integração nativa com React e Firestore. Caso necessário, poderá ser integrado a outros serviços do Google Cloud para armazenamento de imagens ou processamento adicional.
+> O sistema será hospedado no Vercel, que fornece deploy rápido, HTTPS automático e integração nativa com React. Caso necessário, poderá ser integrado a outros serviços do Google Cloud para armazenamento de imagens ou processamento adicional.
 # 8. Regras de Negócio
 * RN1.0 – Unicidade do Livro
 > Cada livro cadastrado no sistema deve ser único. O sistema deve verificar e impedir o registro de um livro que possua o mesmo título e autor de outro já existente, exceto quando se tratar de uma edição diferente do mesmo livro. (Relacionado a RF1.0)
